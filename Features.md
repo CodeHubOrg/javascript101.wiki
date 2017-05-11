@@ -9,7 +9,7 @@
 * Code of Conduct
 * JS Latest News
 * JS fundamentals
-* Stats
+* Stats and Graphs
 * Case Studies (member learning journeys)
 * Games 
 * Events
