@@ -1,7 +1,9 @@
 This section is for useful design resources.
 
 # Mobile First
-We are aiming to provide a progressive web app that will delight our users on all devices.  Focus on a simple and inuitive mobile design and enhance for larger screens.
+We are aiming to provide a progressive web app that will delight our users on all devices.  
+
+Focus on a simple and inuitive mobile design and enhance for larger screens.
 
 # Inspirational Responsive Web Design Features
 
