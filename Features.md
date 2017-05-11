@@ -2,6 +2,7 @@
 ## Pages
 * Why JS?
 * Book reviews by members or dedicated page
+* 10 JS101 Values eg https://buffer.com/about (scroll down)
 * TIL
 * Turn prev discussions into blog format
 * TL:DR Blog post links
