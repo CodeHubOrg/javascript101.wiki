@@ -24,7 +24,7 @@
 * Showcase
 * VR
 
-##API Integration
+## API Integration
 * Meet up 
 * Members (Github API integration)
 
