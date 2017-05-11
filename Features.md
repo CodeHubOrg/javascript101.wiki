@@ -1,4 +1,3 @@
-# Features
 ## Pages
 * Why JS?
 * Book reviews by members or dedicated page
