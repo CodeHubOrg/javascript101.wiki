@@ -11,7 +11,7 @@ Term | Definition
 AJAX | 
 API | 
 Anonymous Function | 
-Array | 
+(Array)[https://github.com/CodeHubOrg/javascript101/wiki/Array] | 
 Argument |
 Asynchronous |
 Callback | 
