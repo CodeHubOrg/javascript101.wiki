@@ -1,4 +1,5 @@
-# Array
+# Term 
+Array
 
 # Definition
 An array is a list of elements
