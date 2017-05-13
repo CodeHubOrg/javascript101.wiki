@@ -2,6 +2,7 @@
 * Fundamentals 
 * Acronyms 
 * Frameworks 
+* People
 * Tools
 
 ## Create a wiki sub page
