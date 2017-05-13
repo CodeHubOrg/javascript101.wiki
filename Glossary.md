@@ -5,9 +5,9 @@
 * People
 * Tools
 
-## Create a wiki sub page
+## Glossary Page Layout
 See 
-[Array](https://github.com/CodeHubOrg/javascript101/wiki/Array) for example layout
+[Array](https://github.com/CodeHubOrg/javascript101/wiki/Array) for example layout that will be parsed into data for the site.
 
 ## Index 
 
