@@ -1,3 +1,4 @@
+- [Pages](https://github.com/CodeHubOrg/javascript101/wiki/Page)
 - [Design](https://github.com/CodeHubOrg/javascript101/wiki/Design)
 - [Features](https://github.com/CodeHubOrg/javascript101/wiki/Features)  
 - [Glossary](https://github.com/CodeHubOrg/javascript101/wiki/Glossary)
