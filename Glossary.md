@@ -4,6 +4,11 @@
 * Frameworks 
 * Tools
 
+## Example Glossary Row
+Term | Definition | Description | Categories | Resources 
+--- | ---
+AJAX | The JavaScript Array object is a global object that is used in the construction of arrays; which are high-level, list-like objects. | Javascript has many array methods that are useful.  map, filter and reduce are frequently used in functional programming. | [JavaScript’s Map, Reduce, and Filter](https://danmartensen.svbtle.com/javascripts-map-reduce-and-filter) 
+
 ## Glossary 
 
 Term | Definition 
