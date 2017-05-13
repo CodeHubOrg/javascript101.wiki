@@ -5,6 +5,7 @@
 * Tools
 
 ## Glossary 
+
 Term | Definition | Category
 --- | ---
 AJAX | 
