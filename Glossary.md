@@ -4,6 +4,10 @@
 * Frameworks 
 * Tools
 
+## Create a wiki sub page
+See 
+[Array](https://github.com/CodeHubOrg/javascript101/wiki/Array) for example layout
+
 ## Glossary 
 
 Term | Definition 
