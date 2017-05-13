@@ -34,9 +34,11 @@ Event |
 Framework | 
 Function | 
 Functional Programming | 
+Generator | 
 Git | 
 Higher Order Function | 
 Immutable |
+Iterator |
 Imperative Programming |
 JSON | 
 Hoisting |
