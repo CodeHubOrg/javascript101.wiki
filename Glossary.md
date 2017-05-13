@@ -6,7 +6,7 @@
 
 ## Glossary 
 
-Term | Definition | Category
+Term | Definition 
 --- | ---
 AJAX | 
 API | 
