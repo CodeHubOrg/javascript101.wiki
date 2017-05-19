@@ -19,3 +19,7 @@ Focus on a simple and inuitive mobile design and enhance for larger screens.
 ## **[Habu](https://www.habu.co/)**  
 * top menu is hidden until you scroll
 * chat bot icon fixed to bottom right of screen
+
+## **[Clook](https://www.clook.net/)**  
+* SVG animations
+* SVG people image
